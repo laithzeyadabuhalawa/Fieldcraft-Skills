@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "repository": "fieldcraft-skills",
+  "skill_count": 50,
+  "skills": [
+    {
+      "name": "account-journey",
+      "description": "Design, audit, or implement secure account flows including registration, sign-in, verification, recovery, sessions, MFA, and account removal.",
+      "category": "identity",
+      "path": "account-journey/SKILL.md"
+    },
+    {
+      "name": "architecture-fieldguide",
+      "description": "Evaluate or design application architecture by tracing requirements, quality attributes, boundaries, tradeoffs, and operational consequences.",
+      "category": "software-design",
+      "path": "architecture-fieldguide/SKILL.md"
+    },
+    {
+      "name": "boundary-keeper",
+      "description": "Inspect and strengthen application security boundaries in web apps, services, and APIs, with findings grounded in the actual code and deployment context.",
+      "category": "security",
+      "path": "boundary-keeper/SKILL.md"
+    },
+    {
+      "name": "cache-compass",
+      "description": "Select and implement a cache strategy by matching freshness, identity boundaries, invalidation, and failure behavior to the data.",
+      "category": "data-engineering",
+      "path": "cache-compass/SKILL.md"
+    },
+    {
+      "name": "client-state-maps",
+      "description": "Model frontend interaction state for complex forms, dialogs, async workflows, and multi-step product experiences.",
+      "category": "interface-engineering",
+      "path": "client-state-maps/SKILL.md"
+    },
+    {
+      "name": "cloud-cost-sense",
+      "description": "Find avoidable cloud and service costs by connecting billing signals to product usage, architecture, reliability, and ownership.",
+      "category": "operations",
+      "path": "cloud-cost-sense/SKILL.md"
+    },
+    {
+      "name": "component-foundry",
+      "description": "Design or implement reusable interface components with clear responsibilities, accessible behavior, composable APIs, and reliable states.",
+      "category": "interface-engineering",
+      "path": "component-foundry/SKILL.md"
+    },
+    {
+      "name": "consentful-measurement",
+      "description": "Plan or improve product analytics with data minimization, clear event semantics, consent controls, and privacy-aware retention.",
+      "category": "privacy",
+      "path": "consentful-measurement/SKILL.md"
+    },
+    {
+      "name": "container-craft",
+      "description": "Build or review container images and local container workflows for predictable builds, smaller attack surface, and safe runtime behavior.",
+      "category": "platform-engineering",
+      "path": "container-craft/SKILL.md"
+    },
+    {
+      "name": "contract-harbor",
+      "description": "Design, document, or evolve an HTTP API contract with clear resources, validation, errors, security, and compatibility behavior.",
+      "category": "api-design",
+      "path": "contract-harbor/SKILL.md"
+    },
+    {
+      "name": "crafted-interface",
+      "description": "Improve an existing product interface so its visual language feels coherent, intentional, and specific to the product. Use for a focused UI polish pass, not a rebrand or feature redesign.",
+      "category": "visual-design",
+      "path": "crafted-interface/SKILL.md"
+    },
+    {
+      "name": "data-import-export",
+      "description": "Design reliable data import and export workflows with validation, previews, privacy controls, resumability, and clear error handling.",
+      "category": "data-engineering",
+      "path": "data-import-export/SKILL.md"
+    },
+    {
+      "name": "debug-trail",
+      "description": "Diagnose a bug systematically by reproducing the failure, tracing evidence to a cause, and verifying a focused fix.",
+      "category": "software-quality",
+      "path": "debug-trail/SKILL.md"
+    },
+    {
+      "name": "dependency-shepherd",
+      "description": "Maintain software dependencies safely by assessing update risk, security advisories, compatibility, licensing, and reproducible builds.",
+      "category": "software-maintenance",
+      "path": "dependency-shepherd/SKILL.md"
+    },
+    {
+      "name": "design-token-atlas",
+      "description": "Create, document, or rationalize design tokens that connect product decisions to reusable colors, type, spacing, surfaces, and motion.",
+      "category": "design-systems",
+      "path": "design-token-atlas/SKILL.md"
+    },
+    {
+      "name": "docs-gardener",
+      "description": "Create or improve project documentation so users and contributors can install, understand, operate, and change a system successfully.",
+      "category": "documentation",
+      "path": "docs-gardener/SKILL.md"
+    },
+    {
+      "name": "flagship-rollouts",
+      "description": "Plan controlled software releases using feature flags, progressive exposure, health signals, and a clear rollback path.",
+      "category": "release-engineering",
+      "path": "flagship-rollouts/SKILL.md"
+    },
+    {
+      "name": "form-flow",
+      "description": "Design or improve forms so people can complete them confidently, recover from mistakes, and understand what happens to submitted information.",
+      "category": "interaction-design",
+      "path": "form-flow/SKILL.md"
+    },
+    {
+      "name": "inbox-delivery",
+      "description": "Design reliable transactional email delivery, including templates, queueing, suppression, security, and delivery event handling.",
+      "category": "messaging",
+      "path": "inbox-delivery/SKILL.md"
+    },
+    {
+      "name": "incident-compass",
+      "description": "Prepare an incident response process or help coordinate a live service incident with clear roles, communication, mitigation, and follow-up.",
+      "category": "operations",
+      "path": "incident-compass/SKILL.md"
+    },
+    {
+      "name": "job-queuecraft",
+      "description": "Design or improve asynchronous and scheduled work with safe retries, idempotent effects, observability, and graceful failure handling.",
+      "category": "background-work",
+      "path": "job-queuecraft/SKILL.md"
+    },
+    {
+      "name": "launch-map",
+      "description": "Review an application or product for launch readiness, identify evidence-backed risks, and turn the findings into a prioritized action plan.",
+      "category": "readiness",
+      "path": "launch-map/SKILL.md"
+    },
+    {
+      "name": "lingua-layout",
+      "description": "Localize an interface for additional languages and scripts, including right-to-left layout, pluralization, locale formatting, and mixed-direction content.",
+      "category": "localization",
+      "path": "lingua-layout/SKILL.md"
+    },
+    {
+      "name": "notification-craft",
+      "description": "Design useful in-product, push, or email notifications with clear triggers, user controls, accessibility, delivery behavior, and deduplication.",
+      "category": "product-experience",
+      "path": "notification-craft/SKILL.md"
+    },
+    {
+      "name": "offline-weave",
+      "description": "Add deliberate offline and reconnect behavior to a web application, including cache policy, queued actions, conflicts, and updates.",
+      "category": "web-platform",
+      "path": "offline-weave/SKILL.md"
+    },
+    {
+      "name": "open-door-accessibility",
+      "description": "Audit and improve the accessibility of a web or app experience, covering semantics, keyboard use, assistive technology, contrast, motion, and forms.",
+      "category": "accessibility",
+      "path": "open-door-accessibility/SKILL.md"
+    },
+    {
+      "name": "payment-rails",
+      "description": "Design or review payment and billing flows for safe authorization, idempotent processing, clear user feedback, and reliable reconciliation.",
+      "category": "payments",
+      "path": "payment-rails/SKILL.md"
+    },
+    {
+      "name": "pipeline-keeper",
+      "description": "Design or improve a build and delivery pipeline that gives fast, trustworthy feedback and deploys artifacts safely.",
+      "category": "release-engineering",
+      "path": "pipeline-keeper/SKILL.md"
+    },
+    {
+      "name": "privacy-lifecycle",
+      "description": "Map personal data through collection, use, access, retention, export, and deletion so product behavior matches privacy commitments.",
+      "category": "privacy",
+      "path": "privacy-lifecycle/SKILL.md"
+    },
+    {
+      "name": "product-discovery",
+      "description": "Explore a product problem before implementation by clarifying users, evidence, constraints, alternatives, and the smallest useful next step.",
+      "category": "product",
+      "path": "product-discovery/SKILL.md"
+    },
+    {
+      "name": "product-microcopy",
+      "description": "Write or refine concise interface text that helps people understand actions, decisions, errors, and next steps in a product.",
+      "category": "content-design",
+      "path": "product-microcopy/SKILL.md"
+    },
+    {
+      "name": "query-plan-lens",
+      "description": "Diagnose slow database operations by tracing application queries, inspecting representative query plans, and fixing measured causes.",
+      "category": "data-engineering",
+      "path": "query-plan-lens/SKILL.md"
+    },
+    {
+      "name": "release-train",
+      "description": "Prepare a software release with traceable versions, accurate change notes, compatibility checks, and a usable rollback or recovery plan.",
+      "category": "release-engineering",
+      "path": "release-train/SKILL.md"
+    },
+    {
+      "name": "requirements-blueprint",
+      "description": "Turn an ambiguous feature request into a concise, testable product brief with user outcomes, scope, edge cases, and acceptance signals.",
+      "category": "product",
+      "path": "requirements-blueprint/SKILL.md"
+    },
+    {
+      "name": "responsive-composition",
+      "description": "Adapt a product interface to different viewport sizes, input methods, content lengths, and user settings without losing task clarity.",
+      "category": "interface-engineering",
+      "path": "responsive-composition/SKILL.md"
+    },
+    {
+      "name": "restore-drill",
+      "description": "Plan and conduct a safe backup restoration exercise that proves data can be recovered within the organization’s recovery needs.",
+      "category": "reliability",
+      "path": "restore-drill/SKILL.md"
+    },
+    {
+      "name": "review-lens",
+      "description": "Review a code change for correctness, security, compatibility, maintainability, and missing verification, prioritizing actionable defects over style preferences.",
+      "category": "software-quality",
+      "path": "review-lens/SKILL.md"
+    },
+    {
+      "name": "safe-file-gate",
+      "description": "Design or improve a file-upload pipeline that validates, stores, processes, and serves user-provided files safely.",
+      "category": "data-security",
+      "path": "safe-file-gate/SKILL.md"
+    },
+    {
+      "name": "schema-flightplan",
+      "description": "Plan and implement database schema changes with attention to data integrity, lock behavior, deployment order, and rollback or recovery.",
+      "category": "data-engineering",
+      "path": "schema-flightplan/SKILL.md"
+    },
+    {
+      "name": "search-craft",
+      "description": "Improve discoverability and technical SEO for public web pages while preserving accurate content and user privacy.",
+      "category": "discoverability",
+      "path": "search-craft/SKILL.md"
+    },
+    {
+      "name": "search-experience",
+      "description": "Design an in-product search experience with useful query behavior, filters, ranking controls, empty states, and safe access boundaries.",
+      "category": "product-experience",
+      "path": "search-experience/SKILL.md"
+    },
+    {
+      "name": "signal-room",
+      "description": "Design or improve application observability so teams can detect failures, understand user impact, and trace causes without exposing sensitive data.",
+      "category": "observability",
+      "path": "signal-room/SKILL.md"
+    },
+    {
+      "name": "soft-focus-ui",
+      "description": "Improve the comfort and readability of a digital interface through careful contrast, typography, surfaces, spacing, and motion without imposing a new visual identity.",
+      "category": "visual-design",
+      "path": "soft-focus-ui/SKILL.md"
+    },
+    {
+      "name": "surge-proof-systems",
+      "description": "Model service capacity and improve resilience under expected growth, bursts, slow dependencies, or sustained high load.",
+      "category": "reliability",
+      "path": "surge-proof-systems/SKILL.md"
+    },
+    {
+      "name": "swift-listing",
+      "description": "Design or improve a searchable, filterable, paginated data listing with efficient queries and clear loading, empty, and error behavior.",
+      "category": "data-experience",
+      "path": "swift-listing/SKILL.md"
+    },
+    {
+      "name": "tenant-guard",
+      "description": "Audit or implement tenant isolation across application queries, caches, jobs, files, exports, and administrative paths.",
+      "category": "security",
+      "path": "tenant-guard/SKILL.md"
+    },
+    {
+      "name": "test-orchard",
+      "description": "Build a practical, risk-based testing strategy or improve existing automated checks for an application, library, or service.",
+      "category": "testing",
+      "path": "test-orchard/SKILL.md"
+    },
+    {
+      "name": "type-foundry",
+      "description": "Create or refine a digital product’s typography system for clear hierarchy, consistent rhythm, and reliable rendering across languages and screens.",
+      "category": "visual-design",
+      "path": "type-foundry/SKILL.md"
+    },
+    {
+      "name": "visual-regression",
+      "description": "Set up or improve visual regression checks that catch meaningful interface changes without drowning teams in flaky screenshot diffs.",
+      "category": "software-quality",
+      "path": "visual-regression/SKILL.md"
+    },
+    {
+      "name": "web-vitals-lab",
+      "description": "Diagnose and improve frontend loading, responsiveness, and visual stability using field data, lab tools, and focused code changes.",
+      "category": "performance",
+      "path": "web-vitals-lab/SKILL.md"
+    }
+  ]
+}
